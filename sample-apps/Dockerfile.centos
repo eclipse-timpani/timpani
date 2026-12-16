@@ -39,7 +39,7 @@ RUN dnf -y --nobest install \
 RUN dnf -y --nobest install crypto-policies-scripts && update-crypto-policies --set LEGACY
 
 WORKDIR	/apps
-RUN git clone http://mod.lge.com/hub/timpani/sample-apps.git
+RUN git clone --depth 1 https://github.com/eclipse-timpani/timpani.git .
 
 WORKDIR	/apps/sample-apps/build
 RUN cmake ..

@@ -179,7 +179,6 @@ tt_error_t init_apex_list(struct context *ctx)
 }
 
 // CoreData Provider communication definitions and structures
-// Copied from http://mod.lge.com/hub/sdvcore/coredata_provider/-/blob/master/src/app_data_receiver.hpp
 #define COREDATA_SOCKET_PATH "/tmp/appdata/appdata.sock"
 
 #define MAX_APP_NAME_LEN   256
