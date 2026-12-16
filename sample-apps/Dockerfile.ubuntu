@@ -9,7 +9,7 @@ RUN apt-get update && apt-get install -y \
                         git
 
 WORKDIR	/apps
-RUN git clone http://mod.lge.com/hub/timpani/sample-apps.git
+RUN git clone --depth 1 https://github.com/eclipse-timpani/timpani.git .
 
 WORKDIR	/apps/sample-apps/build
 RUN cmake ..
